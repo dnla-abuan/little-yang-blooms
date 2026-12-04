@@ -1,0 +1,131 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <title>Little Yang Blooms</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">little yang blooms</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#flowers">Our Flowers</a></li>
+                <li><a href="#about">About Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <h1>Where Beauty Blooms Through Every Season.</h1>
+
+                <p>
+                    A little world inspired by the beauty of flowers and the stories they hold.
+                    A reminder that every season has its purpose, every journey has its beauty,
+                    and every soul deserves to bloom.
+                </p>
+
+                <button type="button" onclick="document.getElementById('flowers').scrollIntoView({behavior: 'smooth'})">
+                    Discover More
+                </button>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/hero.jpg" alt="A beautiful landscape">
+            </div>
+
+        </section>
+
+
+        <!-- Flower Collection -->
+        <section class="information" id="flowers">
+
+            <h2>Designed to make you smile.</h2>
+
+            <div class="information-container">
+
+                <div class="info-item">
+                    <div class="info-box">
+                        <img src="images/tulips.jpg" alt="Pink tulips">
+                    </div>
+                    <h3>Tulips</h3>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-box">
+                        <img src="images/sunflowers.jpg" alt="Sunflowers">
+                    </div>
+                    <h3>Sunflowers</h3>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-box">
+                        <img src="images/roses.jpg" alt="Roses">
+                    </div>
+                    <h3>Roses</h3>
+                </div>
+
+                <div class="info-item">
+                    <div class="info-box">
+                        <img src="images/lilies.jpg" alt="Lilies">
+                    </div>
+                    <h3>Lilies</h3>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Quote Section -->
+        <section class="quote">
+
+            <blockquote>
+                “If I had a flower for every time I thought of you,
+                I could walk through my garden forever.”
+            </blockquote>
+
+            <p class="quote-author">— Alfred Lord Tennyson</p>
+
+        </section>
+
+
+        <!-- Call to Action -->
+        <section class="call-to-action">
+
+            <div class="cta-content">
+                <h2>Let Flowers Brighten Your Day!</h2>
+                <p>Find the perfect flowers to make every moment special.</p>
+            </div>
+
+            <button type="button" onclick="document.getElementById('flowers').scrollIntoView({behavior: 'smooth'})">
+                Explore Flowers
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer id="about">
+        <p>© 2026 Little Yang Blooms. All Rights Reserved.</p>
+        <p>Built with The Odin Project</p>
+    </footer>
+
+</body>
+</html>
